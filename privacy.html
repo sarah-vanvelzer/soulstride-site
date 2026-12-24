@@ -42,12 +42,12 @@
         }
 
         a {
-            color: #5688e0;
+            color: #00487c;
             text-underline-offset: 3px
         }
 
         a:focus-visible {
-            outline: 3px solid #5688e0;
+            outline: 3px solid #00487c;
             outline-offset: 3px;
             border-radius: 6px
         }
@@ -261,6 +261,12 @@
             margin: 0 0 8px
         }
 
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 24px
+        }
+
         .doc {
             padding-top: 32px;
             padding-bottom: 80px
@@ -418,8 +424,7 @@
     </main>
     <footer>
         <div class="w">
-            <p><a href="mailto:soulstrideapp@gmail.com">soulstrideapp@gmail.com</a> · <a href="privacy.html">Privacy
-                    policy</a></p>
+            <p class="links"><a href="mailto:soulstrideapp@gmail.com">soulstrideapp@gmail.com</a><a href="privacy.html">Privacy policy</a></p>
             <p>Soulstride gives general training guidance, not medical advice. Garmin and Garmin Connect are trademarks
                 of Garmin Ltd. or its subsidiaries. Soulstride is not affiliated with or endorsed by Garmin.</p>
         </div>

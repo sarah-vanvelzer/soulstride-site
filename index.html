@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Soulstride: the plan that keeps up with you</title>
     <meta name="description" content="A running app that adjusts your race plan to the day you are having.">
+    <meta property="og:title" content="Soulstride: the plan that keeps up with you">
+    <meta property="og:description" content="A running app that adjusts your race plan to the day you are having.">
     <link rel="icon" href="favicon.png">
     <style>
         /* Karrik: SIL OFL 1.1, by Jean-Baptiste Morizot and Lucas Le Bihan, Velvetyne. Switzer: Indian Type Foundry, Fontshare. */
@@ -42,12 +44,12 @@
         }
 
         a {
-            color: #5688e0;
+            color: #00487c;
             text-underline-offset: 3px
         }
 
         a:focus-visible {
-            outline: 3px solid #5688e0;
+            outline: 3px solid #00487c;
             outline-offset: 3px;
             border-radius: 6px
         }
@@ -131,278 +133,25 @@
             font-size: 15px !important
         }
 
-        /* ===== App screens. Values copied from the app: theme.ts, app-text.tsx and each screen ===== */
-        .app {
-            background: #fafafa;
-            border: 1px solid #c5c5c5;
-            border-radius: 40px;
-            padding: 32px;
-            max-width: 402px;
+        /* Screenshots of the real app. Take new ones when it changes. */
+        .phone {
+            display: block;
             width: 100%;
+            max-width: 340px;
+            height: auto;
             margin: 0 auto;
-            display: grid;
-            gap: 24px;
-            align-content: start;
-            font-size: 16px;
-            line-height: 22px
+            border: 1px solid #c5c5c5;
+            border-radius: 40px
         }
 
         /* Phones line up with the page edges */
-        .hero .app,
-        .move .app {
+        .hero .phone,
+        .move .phone {
             margin-right: 0
         }
 
-        .how .app {
+        .how .phone {
             margin-left: 0
-        }
-
-        .app p {
-            margin: 0;
-            max-width: none
-        }
-
-        .app .title {
-            font: 400 30px/36px Karrik
-        }
-
-        .app .heading {
-            font: 400 28px/34px Karrik
-        }
-
-        .app .card-heading {
-            font: 400 22px/26px Karrik
-        }
-
-        .app .name {
-            font-weight: 600;
-            font-size: 16px;
-            line-height: 21px
-        }
-
-        .app .sm {
-            font-size: 15px;
-            line-height: 20px
-        }
-
-        .app .muted {
-            color: rgba(15, 38, 38, .7)
-        }
-
-        .app .center {
-            text-align: center
-        }
-
-        .stack {
-            display: grid;
-            gap: 4px
-        }
-
-        .list {
-            display: grid;
-            gap: 12px
-        }
-
-        .between {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline
-        }
-
-        .between .link {
-            color: #5688e0;
-            text-decoration: underline
-        }
-
-        .tag {
-            font: 400 13px/17px Karrik;
-            color: #0f2626;
-            background: #81bcf0;
-            border-radius: 5px;
-            padding: 2px 6px;
-            white-space: nowrap;
-            justify-self: start
-        }
-
-        /* session-card.tsx */
-        .session {
-            display: grid;
-            gap: 12px;
-            padding: 20px;
-            border-radius: 15px;
-            background: #00487c;
-            color: #fafafa
-        }
-
-        .session .summary {
-            font-weight: 600;
-            font-size: 18px;
-            line-height: 24px
-        }
-
-        .soft {
-            opacity: .8
-        }
-
-        .actions {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 8px;
-            padding-top: 4px
-        }
-
-        .actions span {
-            display: grid;
-            place-items: center;
-            min-height: 44px;
-            border-radius: 30px;
-            background: #fafafa;
-            color: #00487c;
-            font-weight: 600;
-            font-size: 15px;
-            line-height: 20px
-        }
-
-        /* day-row.tsx */
-        .day {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            min-height: 48px;
-            padding: 8px 20px;
-            border-radius: 15px;
-            background: #eaeaea
-        }
-
-        .day.tall {
-            padding: 16px 20px
-        }
-
-        .day .when {
-            flex: 0 0 64px;
-            font: 400 15px/19px Karrik;
-            color: rgba(15, 38, 38, .7)
-        }
-
-        .day .today {
-            color: #00487c
-        }
-
-        .day .text {
-            flex: 1;
-            display: grid;
-            gap: 2px
-        }
-
-        /* week-chart.tsx */
-        .chart {
-            display: flex;
-            align-items: flex-end;
-            gap: 6px
-        }
-
-        .chart span {
-            flex: 1;
-            display: grid;
-            gap: 6px;
-            text-align: center;
-            font-size: 15px;
-            line-height: 20px
-        }
-
-        .chart i {
-            border-radius: 3px
-        }
-
-        .chart .next i {
-            opacity: .4
-        }
-
-        /* question-card.tsx, energy-picker.tsx and sleep-slider.tsx */
-        .question {
-            display: grid;
-            gap: 12px;
-            padding: 16px 20px;
-            border-radius: 15px;
-            background: #eaeaea
-        }
-
-        .faces {
-            display: flex;
-            justify-content: space-around;
-            gap: clamp(10px, 1.4vw, 16px)
-        }
-
-        .faces div {
-            flex: 1;
-            min-width: 0;
-            max-width: 77px;
-            display: grid;
-            grid-template-columns: 100%;
-            gap: 8px;
-            text-align: center;
-            font-size: 15px;
-            line-height: 20px
-        }
-
-        .faces svg {
-            display: block;
-            width: 100%
-        }
-
-        .faces .on {
-            font-weight: 600
-        }
-
-        .slider {
-            position: relative;
-            height: 32px
-        }
-
-        .slider::before {
-            content: "";
-            position: absolute;
-            inset: 12px 0;
-            border-radius: 4px;
-            background: linear-gradient(90deg, #81bcf0, #918ef4)
-        }
-
-        .slider i {
-            position: absolute;
-            top: 4px;
-            left: calc((100% - 24px) * .2);
-            width: 24px;
-            height: 24px;
-            border-radius: 50%;
-            background: #00487c
-        }
-
-        /* The iPhone's own menu, opened by tapping a run */
-        .menu-spot {
-            position: relative;
-            margin-bottom: 184px
-        }
-
-        .menu {
-            position: absolute;
-            z-index: 1;
-            top: calc(100% + 6px);
-            left: 50%;
-            transform: translateX(-50%);
-            width: 270px;
-            border-radius: 14px;
-            background: #fff;
-            box-shadow: 0 10px 40px rgba(15, 38, 38, .28);
-            font-family: -apple-system, system-ui, sans-serif
-        }
-
-        .menu span {
-            display: block;
-            padding: 11px 16px
-        }
-
-        .menu span+span {
-            border-top: 1px solid #eaeaea
         }
 
         .how {
@@ -421,39 +170,21 @@
             gap: 32px
         }
 
+        .steps li {
+            display: grid;
+            grid-template-columns: 40px 1fr;
+            counter-increment: step
+        }
+
+        .steps li::before {
+            content: counter(step);
+            grid-row: span 2;
+            font: 400 32px/1 Karrik;
+            color: #00487c
+        }
+
         .steps p {
             margin: 6px 0 0
-        }
-
-        /* check-in-screen.tsx, select-field.tsx and button.tsx */
-        .field {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            min-height: 44px;
-            padding: 0 16px;
-            border: 2px solid #c5c5c5;
-            border-radius: 12px;
-            background: #fafafa
-        }
-
-        .primary {
-            display: grid;
-            place-items: center;
-            min-height: 51px;
-            border-radius: 30px;
-            background: #00487c;
-            color: #fafafa;
-            font-weight: 600
-        }
-
-        .plain {
-            display: grid;
-            place-items: center;
-            min-height: 44px;
-            color: #00487c;
-            font-weight: 600;
-            font-size: 15px
         }
 
         .move {
@@ -475,7 +206,26 @@
         }
 
         .data p {
-            max-width: 40em
+            max-width: 36em
+        }
+
+        .join {
+            padding-bottom: 104px
+        }
+
+        .join .card {
+            padding: 56px 24px;
+            border-radius: 15px;
+            background: #eaeaea;
+            text-align: center
+        }
+
+        .join p {
+            margin: 12px 0 28px
+        }
+
+        .join .small {
+            margin: 20px 0 0
         }
 
         footer {
@@ -486,6 +236,12 @@
 
         footer p {
             margin: 0 0 8px
+        }
+
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 24px
         }
 
         .doc {
@@ -532,7 +288,8 @@
 
             .how,
             .move,
-            .data {
+            .data,
+            .join {
                 padding-bottom: 72px
             }
 
@@ -540,12 +297,10 @@
                 order: -1
             }
 
-            .hero .app,
-            .how .app,
-            .move .app {
-                margin: 0 auto;
-                padding: 24px 20px;
-                border-radius: 32px
+            .hero .phone,
+            .how .phone,
+            .move .phone {
+                margin: 0 auto
             }
 
             .doc h1 {
@@ -565,79 +320,15 @@
                 <h1>The plan that keeps up with you</h1>
                 <p>Soulstride is a running app for people training for a race around jobs, kids, classes and shift work.
                     Check in each morning, and your plan adjusts to the day you're actually having.</p><a class="btn"
-                    href="mailto:soulstrideapp@gmail.com?subject=Soulstride%20early%20access">Ask for early access</a>
-                <p class="small">In development. First testers in early 2027.</p>
+                    href="mailto:soulstrideapp@gmail.com?subject=Soulstride%20early%20access&amp;body=Hi!%20I%27d%20like%20to%20try%20Soulstride.%0A%0AI%27m%20training%20for%3A%20%0AMy%20race%20date%3A%20%0AMy%20watch%3A%20">Email us for early access</a>
+                <p class="small">For iPhone. First testers in early 2027.</p>
             </div>
-            <div class="app" role="group" aria-label="The Today screen in the Soulstride app">
-                <div class="stack">
-                    <p class="title">Tuesday, February 2</p>
-                    <p>Week 6 of 9</p>
-                </div>
-                <div class="session">
-                    <div class="stack">
-                        <p class="title">Easy run</p><span class="tag">Adjusted today</span>
-                    </div>
-                    <div class="stack">
-                        <p class="summary">30 mins, conversational</p>
-                        <p class="sm soft">Was: intervals, moved to Thursday</p>
-                    </div>
-                    <p>Your energy is low and you didn’t sleep well, so today is easy. You’ll get more out of the hard run when you’re rested.</p>
-                    <div class="actions" aria-hidden="true"><span>Adjust today</span><span>Undo change</span></div>
-                </div>
-                <div class="list">
-                    <div class="between">
-                        <p class="card-heading">This week</p><span class="sm link" aria-hidden="true">View full plan</span>
-                    </div>
-            <div class="day"><span class="when today">TODAY</span>
-                <div class="text"><p class="name">Easy run</p></div><span class="tag">Adjusted</span>
-            </div>
-            <div class="day"><span class="when">THU 4</span>
-                <div class="text"><p class="name">Intervals</p></div><span class="tag">Moved</span>
-            </div>
-            <div class="day"><span class="when">SAT 6</span>
-                <div class="text"><p class="name">Long run</p></div>
-            </div>
-                </div>
-            </div>
+            <img class="phone" src="images/today.webp" width="804" height="1680"
+                alt="The Today screen. Low energy and bad sleep turned today’s intervals into a 30 minute easy run, and the intervals moved to Thursday.">
         </section>
         <section class="w how">
-            <div class="app" role="group" aria-label="The morning check-in in the Soulstride app">
-                <div class="stack">
-                    <p class="title">Good morning, Sarah</p>
-                    <p>Tuesday, February 2</p>
-                </div>
-                <div class="list">
-                    <div class="question">
-                        <p class="name">How’s your energy today?</p>
-                        <div class="faces">
-                            <div class="on"><svg viewBox="0 0 77 77" aria-hidden="true"><circle cx="38.5" cy="38.5" r="38.5" fill="#81bcf0"/><ellipse cx="30" cy="28.5" rx="3" ry="4.5" fill="#0f2626"/><ellipse cx="47" cy="28.5" rx="3" ry="4.5" fill="#0f2626"/><path d="M25 49 C33 41 44 41 52 49" fill="none" stroke="#0f2626" stroke-width="3" stroke-linecap="round"/><circle cx="38.5" cy="38.5" r="36" fill="none" stroke="#00487c" stroke-width="5"/></svg>Low</div>
-                            <div><svg viewBox="0 0 77 77" aria-hidden="true"><circle cx="38.5" cy="38.5" r="38.5" fill="#5688e0"/><ellipse cx="30" cy="28.5" rx="3" ry="4.5" fill="#0f2626"/><ellipse cx="47" cy="28.5" rx="3" ry="4.5" fill="#0f2626"/><path d="M25 46 H52" fill="none" stroke="#0f2626" stroke-width="3" stroke-linecap="round"/></svg>Medium</div>
-                            <div><svg viewBox="0 0 77 77" aria-hidden="true"><circle cx="38.5" cy="38.5" r="38.5" fill="#918ef4"/><ellipse cx="30" cy="28.5" rx="3" ry="4.5" fill="#0f2626"/><ellipse cx="47" cy="28.5" rx="3" ry="4.5" fill="#0f2626"/><path d="M25 43 C33 51 44 51 52 43" fill="none" stroke="#0f2626" stroke-width="3" stroke-linecap="round"/></svg>High</div>
-                        </div>
-                    </div>
-                    <div class="question">
-                        <p class="name">How did you sleep?</p>
-                        <div class="stack">
-                            <div class="slider" aria-hidden="true"><i></i></div>
-                            <div class="between sm"><span>Terrible</span><span>Fantastic</span></div>
-                        </div>
-                    </div>
-                    <div class="question">
-                        <p class="name">How much time do you have today?</p>
-                        <div class="field"><span>45 minutes</span><svg width="14" height="8" viewBox="0 0 14 8"
-                                aria-hidden="true">
-                                <path d="M1 1 L7 6.5 L13 1" fill="none" stroke="#0f2626" stroke-opacity=".7"
-                                    stroke-width="1.5" stroke-linecap="round" />
-                            </svg></div>
-                    </div>
-                    <div class="question">
-                        <p class="name">Anything else? (Optional)</p>
-                        <div class="field"><span class="muted">Type here...</span></div>
-                    </div>
-                </div>
-                <div class="stack" aria-hidden="true"><span class="primary">See today’s plan</span><span
-                        class="plain">Skip for today</span></div>
-            </div>
+            <img class="phone" src="images/check-in.webp" width="804" height="1680" loading="lazy"
+                alt="The morning check-in. It asks about energy, sleep, time and anything else, like a kid who was up all night.">
             <div class="copy">
                 <h2>How it works</h2>
                 <ol class="steps">
@@ -661,46 +352,11 @@
         <section class="w move">
             <div class="copy">
                 <h2>Busy that day? Move the run.</h2>
-                <p>A late shift or a sick kid doesn't have to cost you the week. Tap a run and pick another day.</p>
+                <p>A late shift or a sick kid doesn't have to cost you the week. Open any run and move it to another day.</p>
                 <p>Soulstride only offers days that keep your hard runs apart.</p>
             </div>
-            <div class="app" role="group" aria-label="The Plan screen in the Soulstride app, moving a long run">
-                <div class="stack center">
-                    <p class="title">5K plan</p>
-                    <p>Race date: February 28, 2027</p>
-                </div>
-                <div class="chart" role="img" aria-label="Nine training weeks. Taller bars mean more running.">
-            <span><i style="height:69px;background:#81bcf0"></i>1</span>
-            <span><i style="height:69px;background:#81bcf0"></i>2</span>
-            <span><i style="height:88px;background:#5688e0"></i>3</span>
-            <span><i style="height:94px;background:#918ef4"></i>4</span>
-            <span><i style="height:69px;background:#81bcf0"></i>5</span>
-            <span><i style="height:107px;background:#00487c"></i><b style="font-weight:600">6</b></span>
-            <span class="next"><i style="height:113px;background:#918ef4"></i>7</span>
-            <span class="next"><i style="height:82px;background:#5688e0"></i>8</span>
-            <span class="next"><i style="height:69px;background:#81bcf0"></i>9</span>
-                </div>
-                <div class="list">
-                    <div class="stack">
-                        <div class="between">
-                            <p class="card-heading">Week 6</p><span style="font-size:14px;line-height:18px">February 1–7</span>
-                        </div>
-                        <p class="sm muted">Busy that day? Tap a run to move it.</p>
-                    </div>
-            <div class="day tall"><span class="when">TUE 2</span>
-                <div class="text"><p class="name">Intervals</p><p class="sm">6 km total, with 5 x 600 m at 5K effort, 90 sec jog between</p></div>
-            </div>
-            <div class="day tall"><span class="when">THU 4</span>
-                <div class="text"><p class="name">Easy run</p><p class="sm">30 mins, conversational</p></div>
-            </div>
-                    <div class="menu-spot">
-            <div class="day tall"><span class="when">SAT 6</span>
-                <div class="text"><p class="name">Long run</p><p class="sm">6.5 km, nice and easy</p></div>
-            </div>
-                        <div class="menu"><span>Swap with Tuesday’s intervals</span><span>Swap with Thursday’s easy run</span><span>Move to Friday</span><span>Move to Sunday</span></div>
-                    </div>
-                </div>
-            </div>
+            <img class="phone" src="images/plan.webp" width="804" height="1680" loading="lazy"
+                alt="The Plan screen. A chart of all 9 weeks, then this week’s three runs, with one marked adjusted and one marked moved.">
         </section>
         <section class="w data">
             <h2>Your data is there to coach you</h2>
@@ -708,11 +364,19 @@
                 answers your note. We don't sell your data, use it to train AI models or send your Garmin runs to AI. <a href="privacy.html">Read the privacy policy</a>.
             </p>
         </section>
+        <section class="w join">
+            <div class="card">
+                <h2>Want to try it first?</h2>
+                <p>Tell us what you're training for, and we'll write back when testing opens.</p>
+                <a class="btn" href="mailto:soulstrideapp@gmail.com?subject=Soulstride%20early%20access&amp;body=Hi!%20I%27d%20like%20to%20try%20Soulstride.%0A%0AI%27m%20training%20for%3A%20%0AMy%20race%20date%3A%20%0AMy%20watch%3A%20">Email us for early access</a>
+                <p class="small">Button not working? Write to <a
+                        href="mailto:soulstrideapp@gmail.com">soulstrideapp@gmail.com</a>.</p>
+            </div>
+        </section>
     </main>
     <footer>
         <div class="w">
-            <p><a href="mailto:soulstrideapp@gmail.com">soulstrideapp@gmail.com</a> · <a href="privacy.html">Privacy
-                    policy</a></p>
+            <p class="links"><a href="mailto:soulstrideapp@gmail.com">soulstrideapp@gmail.com</a><a href="privacy.html">Privacy policy</a></p>
             <p>Soulstride gives general training guidance, not medical advice. Garmin and Garmin Connect are trademarks
                 of Garmin Ltd. or its subsidiaries. Soulstride is not affiliated with or endorsed by Garmin.</p>
         </div>
